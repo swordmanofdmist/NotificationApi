@@ -1,11 +1,6 @@
-@NotificationApi_HostAddress = http://localhost:5043
+@baseUrl = http://localhost:5043
 
-GET {{NotificationApi_HostAddress}}/openapi/v1.json
-Accept: application/json
+POST {{baseUrl}}/api/notifications
+Content-Type: application/json
 
-###
-
-GET {{NotificationApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+"Your transaction was successful!"
